@@ -8,7 +8,7 @@
 
 The engine directly manages Vulkan GPU resources, synchronization, command submission, descriptor sets, and rendering pipelines. It supports graphics and compute workloads and provides a low-level environment for experimenting with **rasterization, hardware ray tracing/query, path tracing, GPU resource management, and rendering performance**.  
 
-### Key Features
+## Key Features
 * **Vulkan Rendering** — Graphics and compute workloads with explicit GPU resource and synchronization management
 * **Hardware Ray Tracing** — BLAS/TLAS acceleration structures; Vulkan ray-tracing pipelines and rayquery
 * **Path Tracing** — Monte Carlo path tracing with Next Event Estimation (NEE)
@@ -19,6 +19,14 @@ The engine directly manages Vulkan GPU resources, synchronization, command submi
 LuminEvo is under active development and serves as a personal environment for exploring **GPU architecture concepts, rendering algorithms, Vulkan programming, and GPU performance**.  
 
 <img src="https://github.com/gpuwangge/LuminError/blob/main/images/LuminEvolutionArch.png" alt="alt text"> 
+
+## Next-Phase Vulkan Modernization
+Because Vulkan evolves quickly, modernize the engine in the next phase with these upgrades:  
+- **Dynamic Rendering** — Skip VkRenderPass and VkFramebuffer. Just name your attachments in the command buffer and start drawing.
+- **Graphics Pipeline Library** — Split a full pipeline into parts that compile in parallel and link fast. This means less shader-compile stutter.
+- **Descriptor Heap** — Descriptors live in GPU memory that you manage directly. Bind one big global table once and index into it. It's a more aggressive successor to Descriptor Buffers.
+- **Timeline Semaphore** — One 64-bit counter replaces fences, binary semaphores and events. It syncs the CPU, the GPU and multiple queues.
+- **Shader Object** — Bind shaders directly and set state dynamically. This skips VkPipeline and VkShaderModule.
 
 ## SimpleRayPipelineDragon
 The model is a classic test asset created by the Stanford Graphics Lab through 3D scanning of a dragon sculpture. It contains approximately 870,000 triangles.  
