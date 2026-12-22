@@ -4,9 +4,9 @@
 </p>
 
 # LuminEvo 
-**LuminEvo** is a **Vulkan-based rendering framework for real-time graphics, hardware ray tracing, and GPU experimentation**, written in C++.  
+LuminEvo is a personal, hobbyist Vulkan-based game engine focused on real-time 3D graphics, hardware ray tracing, and indie game rendering, written in C++.  
 
-The engine directly manages Vulkan GPU resources, synchronization, command submission, descriptor sets, and rendering pipelines. It supports graphics and compute workloads and provides a low-level environment for experimenting with **rasterization, hardware ray tracing/query, path tracing, GPU resource management, and rendering performance**.  
+The engine directly manages Vulkan GPU resources, synchronization, command submission, descriptor sets, and rendering pipelines. It supports graphics and compute workloads and provides a lightweight environment for building game scenes with rasterization, hardware ray tracing/query, path tracing, GPU resource management, and frame-time optimization.  
 
 ## Key Features
 * **Vulkan Rendering** — Graphics and compute workloads with explicit GPU resource and synchronization management
