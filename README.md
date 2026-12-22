@@ -3,30 +3,30 @@
   <img src="https://github.com/gpuwangge/VulkanPlatform/blob/main/images/windowsLogo.png" alt="alt text" width="150" height="120">  
 </p>
 
-# LuminEvo 
-LuminEvo is a personal, hobbyist Vulkan-based game engine focused on real-time 3D graphics, hardware ray tracing, and indie game rendering, written in C++.  
 
-The engine directly manages Vulkan GPU resources, synchronization, command submission, descriptor sets, and rendering pipelines. It supports graphics and compute workloads and provides a lightweight environment for building game scenes with rasterization, hardware ray tracing/query, path tracing, GPU resource management, and frame-time optimization.  
+# LuminEvo
+LuminEvo is a personal, non-commercial hobbyist Vulkan-based game engine focused on real-time 3D graphics, dynamic lighting, and indie game rendering, written in C++.
+
+The engine directly manages Vulkan GPU resources, synchronization, command submission, descriptor sets, and rendering pipelines. It supports graphics and compute workloads and provides a lightweight environment for building game scenes with rasterization, hardware ray tracing/query, path tracing, asset management, and smooth frame-time optimization.
 
 ## Key Features
-* **Vulkan Rendering** — Graphics and compute workloads with explicit GPU resource and synchronization management
-* **Hardware Ray Tracing** — BLAS/TLAS acceleration structures; Vulkan ray-tracing pipelines and rayquery
-* **Path Tracing** — Monte Carlo path tracing with Next Event Estimation (NEE)
+* **Vulkan Rendering** — Graphics and compute workloads with explicit resource and synchronization management
+* **Hardware Ray Tracing** — BLAS/TLAS acceleration structures; Vulkan ray-tracing pipelines and rayquery for dynamic shadows and reflections
+* **Path Tracing** — Monte Carlo path tracing with Next Event Estimation (NEE) for lighting previews
 * **PBR Rendering** — Physically based materials and glTF/GLB asset support
-* **GPU Experiments** — Rendering workloads, compute workloads, ray-tracing experiments, and performance analysis
 * **Modular Architecture** — Decoupled renderer, resource, and pipeline subsystems
 
-LuminEvo is under active development and serves as a personal environment for exploring **GPU architecture concepts, rendering algorithms, Vulkan programming, and GPU performance**.  
-
-<img src="https://github.com/gpuwangge/LuminError/blob/main/images/LuminEvolutionArch.png" alt="alt text"> 
+LuminEvo is under active development and serves as a personal, non-commercial sandbox for learning modern game engine architecture, real-time rendering algorithms, and Vulkan programming.
 
 ## Next-Phase Vulkan Modernization
-Because Vulkan evolves quickly, modernize the engine in the next phase with these upgrades:  
-- **Dynamic Rendering** — Skip VkRenderPass and VkFramebuffer. Just name your attachments in the command buffer and start drawing.
-- **Graphics Pipeline Library** — Split a full pipeline into parts that compile in parallel and link fast. This means less shader-compile stutter.
-- **Descriptor Heap** — Descriptors live in GPU memory that you manage directly. Bind one big global table once and index into it. It's a more aggressive successor to Descriptor Buffers.
-- **Timeline Semaphore** — One 64-bit counter replaces fences, binary semaphores and events. It syncs the CPU, the GPU and multiple queues.
-- **Shader Object** — Bind shaders directly and set state dynamically. This skips VkPipeline and VkShaderModule.
+Because Vulkan evolves quickly, the engine will be modernized in the next phase with these upgrades:
+* **Dynamic Rendering** — Skip `VkRenderPass` and `VkFramebuffer`. Just name your attachments in the command buffer and start drawing.
+* **Graphics Pipeline Library** — Split a full pipeline into parts that compile in parallel and link fast. This means less shader-compile stutter.
+* **Descriptor Heap** — Descriptors live in GPU memory that you manage directly. Bind one big global table once and index into it. It's a more aggressive successor to Descriptor Buffers.
+* **Timeline Semaphore** — One 64-bit counter replaces fences, binary semaphores and events. It syncs the CPU, the GPU and multiple queues.
+* **Shader Object** — Bind shaders directly and set state dynamically. This skips `VkPipeline` and `VkShaderModule`.
+
+<img src="https://github.com/gpuwangge/LuminError/blob/main/images/LuminEvolutionArch.png" alt="alt text"> 
 
 ## SimpleRayPipelineDragon
 The model is a classic test asset created by the Stanford Graphics Lab through 3D scanning of a dragon sculpture. It contains approximately 870,000 triangles.  
