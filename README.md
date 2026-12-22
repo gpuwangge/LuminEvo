@@ -30,7 +30,7 @@ Because Vulkan evolves quickly, the engine will be modernized in the next phase 
 
 ## SimpleRayPipelineDragon
 The model is a classic 3D scan of a dragon sculpture created by the Stanford Graphics Lab, containing approximately 870,000 triangles.  
-With its dense geometric detail, the Dragon model is used to practice core real-time rendering concepts, including BVH/acceleration-structure construction, instance transformations, normal interpolation, hit-record retrieval, and GPU resource synchronization.
+With its dense geometric detail, the Dragon model is used to practice core real-time rendering concepts, including BVH/acceleration-structure construction, instance transformations, normal interpolation, hit-record retrieval, and GPU resource synchronization.  
 **Ray-tracing algorithm:** Whitted-style Ray Tracing.  
 
 <img src="https://github.com/gpuwangge/LuminError/blob/main/images/SimpleRayPipelineDragon1.png" alt="alt text">  
@@ -38,7 +38,7 @@ With its dense geometric detail, the Dragon model is used to practice core real-
 
 ## SimpleRayPipelineSponza
 Sponza is a scene model based on the atrium of the Sponza Palace in Dubrovnik, Croatia. Originally created for a rendering contest, it is widely used by the graphics community because of its complex indoor occlusion, rich materials and textures, pronounced light-and-shadow regions, and spatial layout well suited to studying global illumination, path tracing, light sampling, and denoising.  
-Sponza contains a large number of individual meshes, textures, and material regions, making it great for practicing glTF/GLB asset parsing, PBR material-parameter processing, texture sampling, descriptor management, and instance-level acceleration-structure organization.
+Sponza contains a large number of individual meshes, textures, and material regions, making it great for practicing glTF/GLB asset parsing, PBR material-parameter processing, texture sampling, descriptor management, and instance-level acceleration-structure organization.  
 **Ray-tracing algorithm:** Monte Carlo Path Tracing with Next Event Estimation (NEE) enabled.  
 
 <img src="https://github.com/gpuwangge/LuminError/blob/main/images/SimpleRayPipelineSponza1.png" alt="alt text">  
